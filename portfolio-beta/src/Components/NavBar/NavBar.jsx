@@ -4,6 +4,7 @@ import logo_linkedin from "../../assets/logo_linkedin.png";
 import GoogleScholarIcon from "../Icons/GoogleScholarIcon";
 import { Link } from "react-router-dom";
 import { useTheme } from "../../context/ThemeContext";
+import { SHOW_BLOG } from "../../config";
 
 const NavBar = () => {
   const { isDark, toggleTheme } = useTheme();
@@ -30,7 +31,7 @@ const NavBar = () => {
         <li onClick={() => scrollToSection("publications")}>Publications</li>
         <li onClick={() => scrollToSection("skills")}>Skills</li>
         <li onClick={() => scrollToSection("mywork")}>Projects</li>
-        <li onClick={() => scrollToSection("blog")}>Blog</li>
+        {SHOW_BLOG && <li onClick={() => scrollToSection("blog")}>Blog</li>}
       </ul>
       <div className="nav-right">
         <button

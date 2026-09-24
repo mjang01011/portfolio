@@ -74,8 +74,8 @@
 }
 
 .timeline-card {
-  flex: 0 0 320px;
-  min-width: 280px;
+  flex: 0 0 348px;
+  min-width: 300px;
   background: var(--card-bg);
   border-radius: 12px;
   padding: 20px 24px;
@@ -359,7 +359,7 @@
   }
 
   .timeline-card {
-    flex: 0 0 min(86%, 320px);
+    flex: 0 0 min(86%, 348px);
     min-width: 0;
     padding: 18px 20px;
   }

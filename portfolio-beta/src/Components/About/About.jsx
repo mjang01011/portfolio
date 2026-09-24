@@ -25,7 +25,7 @@ const experiences = [
     title: "Machine Learning Researcher",
     location: "Stanford, CA, USA",
     org: "Stanford Vision and Learning Lab (SVL)",
-    dates: "Jan 2026 – Current",
+    dates: "January 2026 – Current",
     incoming: false,
     details: [
       "Developing new visual generation dataset and benchmarking state-of-the-art image generation models.",
@@ -37,7 +37,7 @@ const experiences = [
     title: "Machine Learning Researcher",
     location: "Durham, NC, USA",
     org: "Advised by Dr. Lawrence Carin, Duke University",
-    dates: "Jan 2025 – May 2025",
+    dates: "January 2025 – May 2025",
     incoming: false,
     details: [
       "Developed a scalable Bag-of-Words topic model that learns interpretable low-dimensional document embeddings.",
@@ -50,7 +50,7 @@ const experiences = [
     title: "Machine Learning Researcher",
     location: "Durham, NC, USA",
     org: "aiMIND Study Group, Duke University",
-    dates: "Mar 2024 – May 2025",
+    dates: "March 2024 – May 2025",
     incoming: false,
     details: [
       "Led the development of a multimodal deep learning model in PyTorch to predict neurodegenerative disease progression, and built scalable pipelines to process 6,000+ retinal images for end-to-end training.",
@@ -60,12 +60,14 @@ const experiences = [
   {
     id: "nvidia-intern",
     group: "experience",
-    title: "Incoming Software Engineering Intern",
+    title: "Software Engineering Intern",
     location: "",
     org: "NVIDIA",
-    dates: "Incoming Fall 2026",
-    incoming: true,
-    details: ["GPU Compute Software QA"],
+    dates: "September 2026 – December 2026",
+    incoming: false,
+    details: [
+      "Developing an agent for GPU confidential computing that automatically determines the root cause of test failures across the GPU stack.",
+    ],
   },
   {
     id: "google-intern",
@@ -76,8 +78,8 @@ const experiences = [
     dates: "June 2026 – September 2026",
     incoming: false,
     details: [
-      "Engineered a Gemini multi-agent postmortem generation pipeline for the Google Cloud Networking team to automate data collection, incident analysis, and reduce report drafting time from days to hours.",
-      "Implemented a scalable evaluation framework utilizing an LLM-as-a-Judge architecture and human-in-the-loop refinement to guarantee the technical accuracy and reliability of generated incident diagnostics.",
+      "Designed and engineered a multi-agent postmortem generation pipeline end-to-end within the Google Cloud Networking team to automate data collection, analyze incidents, determine root cause, and reduce report drafting time from days to minutes, with adaptable features and Google-wide exposure for broader organization use.",
+      "Implemented a scalable evaluation framework utilizing LLM-as-a-Judge with VertexAI and human-in-the-loop refinement to guarantee the technical accuracy and reliability of generated incident diagnostics.",
     ],
   },
   {

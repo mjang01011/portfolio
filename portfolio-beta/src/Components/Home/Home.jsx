@@ -3,6 +3,7 @@ import About from "../About/About";
 import Skills from "../Skills/Skills";
 import MyWork from "../MyWork/MyWork";
 import Blogs from "../Blogs/Blogs";
+import { SHOW_BLOG } from "../../config";
 
 const Home = () => {
   return (
@@ -11,7 +12,7 @@ const Home = () => {
       <About />
       <Skills />
       <MyWork />
-      <Blogs />
+      {SHOW_BLOG && <Blogs />}
     </>
   );
 };
