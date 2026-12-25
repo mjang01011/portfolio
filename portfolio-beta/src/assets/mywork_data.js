@@ -9,14 +9,14 @@ const mywork_data = [
   {
     name: "Travel Planner",
     img: project_travel_planner,
-    stack: "Python, LangChain, Streamlit, OpenAI, Gemini, Google Maps, MongoDB",
+    stack: "Python, LangChain, Streamlit, GPT, Gemini, Google Maps, MongoDB",
     link: "https://github.com/mjang01011/TravelPlanner"
   
   },
   {
     name: "Evaluation of Self-Supervised Learning Frameworks: SimCLR and RotNet",
     img: project_ece661,
-    stack: "Python (PyTorch), WanDB",
+    stack: "Python (PyTorch), wandb",
     link: "https://github.com/mjang01011/Duke_ECE661_Final-Project-An_Evaluation_of_Self-Supervised_Learning_Method-SimCLR_and_RotNet"
   },
   {

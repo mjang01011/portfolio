@@ -25,7 +25,14 @@ export const ThemeProvider = ({ children }) => {
     localStorage.setItem("theme", isDark ? "dark" : "light");
   }, [isDark]);
 
-  const toggleTheme = () => setIsDark((prev) => !prev);
+  const toggleTheme = () => {
+    const root = document.documentElement;
+    root.classList.add("theme-transitioning");
+    setIsDark((prev) => !prev);
+    window.setTimeout(() => {
+      root.classList.remove("theme-transitioning");
+    }, 220);
+  };
 
   return (
     <ThemeContext.Provider value={{ isDark, toggleTheme }}>
